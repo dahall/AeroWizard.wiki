@@ -1,4 +1,3 @@
-# Documentation
 On this page:
 * [Initializing pages](#initializing-pages)
 * [Handling page commits](#handling-page-commits)
