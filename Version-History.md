@@ -1,3 +1,5 @@
+* 2.1.11
+  * Added ability to turn off validation of Cancel button (WizardControl.CancelCausesValidation property)
 * 2.1.10
   * Changed Cancelling hander
   * Updated for use in VS17
